@@ -4,7 +4,7 @@ An interactive **Power BI** project for exploring insurance portfolio performanc
 
 ## Dashboard preview
 
-![Insurance Performance Dashboard](Screenshot%202026-01-28%20230302.png)
+![Insurance Performance Dashboard](assets/insurance-dashboard-preview.png)
 
 ## Business overview
 
@@ -44,18 +44,19 @@ The report brings together key insurance metrics and views across policies, cust
 - **Power Query** — data import and transformation
 - **Microsoft Excel** — source data
 
-## Repository files
+## Repository structure
 
 | File | Description |
 |---|---|
-| [Project 2.pbix](Project%202.pbix) | Power BI report file |
-| [Insurance+Customer+Feedback.xlsx](Insurance%2BCustomer%2BFeedback.xlsx) | Excel source dataset |
-| [Dashboard screenshot](Screenshot%202026-01-28%20230302.png) | Dashboard preview |
+| [Power BI report](Insurance_Performance_Claims_Dashboard.pbix) | Interactive Power BI report |
+| [Excel source dataset](Insurance%2BCustomer%2BFeedback.xlsx) | Source workbook |
+| [Dashboard preview](assets/insurance-dashboard-preview.png) | Screenshot of the report |
+| [KPI documentation](docs/DAX-MEASURES.md) | KPI meanings and measure documentation notes |
 
 ## Explore the report
 
 1. Clone or download this repository.
-2. Open `Project 2.pbix` in Power BI Desktop.
+2. Open `Insurance_Performance_Claims_Dashboard.pbix` in Power BI Desktop.
 3. If prompted, update the data source path to the downloaded Excel file.
 4. Refresh the data if required, then explore the report using its filters and visuals.
 5. To test row-level security, use **Modeling → View as** and select the configured **Health** or **Travel** role.
